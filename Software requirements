@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>IT Workshop Website</title>
+</head>
+<body>
+
+    <h1>IT Workshop</h1>
+    <p>Welcome to our Information Technology Workshop</p>
+
+    <hr>
+
+    <h2>About the Workshop</h2>
+    <p>
+        This workshop provides practical knowledge of
+        Information Technology, web development, and
+        computer applications.
+    </p>
+
+    <h2>Workshop Details</h2>
+    <p><b>Duration:</b> 3 Days</p>
+    <p><b>Mode:</b> Offline</p>
+    <p><b>Venue:</b> Computer Laboratory</p>
+
+    <h2>Software Requirements</h2>
+    <ul>
+        <li>Operating System: Windows 10 or later</li>
+        <li>Web Browser: Google Chrome or Mozilla Firefox</li>
+        <li>Code Editor: Visual Studio Code or Notepad</li>
+        <li>Programming Languages: HTML, CSS, JavaScript</li>
+    </ul>
+
+    <h2>Hardware Requirements</h2>
+    <ul>
+        <li>Computer or Laptop</li>
+        <li>Minimum 4 GB RAM</li>
+        <li>Internet Connection</li>
+        <li>Keyboard and Mouse</li>
+    </ul>
+
+    <h2>Topics Covered</h2>
+    <ol>
+        <li>Introduction to Information Technology</li>
+        <li>Basics of HTML</li>
+        <li>Webpage Design using CSS</li>
+        <li>Introduction to JavaScript</li>
+        <li>Creating a Simple Website</li>
+    </ol>
+
+    <h2>Workshop Registration</h2>
+
+    <form>
+        <label>Name:</label>
+        <input type="text" required>
+        <br><br>
+
+        <label>Email:</label>
+        <input type="email" required>
+        <br><br>
+
+        <label>College Name:</label>
+        <input type="text" required>
+        <br><br>
+
+        <label>Department:</label>
+        <input type="text" required>
+        <br><br>
+
+        <button type="submit">Register</button>
+    </form>
+
+    <hr>
+
+    <footer>
+        <p>IT Workshop 2026 | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
+  
