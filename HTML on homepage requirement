@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>IT Workshop Homepage</title>
+</head>
+
+<body bgcolor="#f0f4ff">
+
+    <!-- Header -->
+    <header>
+        <h1 align="center">IT WORKSHOP 2026</h1>
+        <h3 align="center">Learn Today, Lead Tomorrow!</h3>
+    </header>
+
+    <hr>
+
+    <!-- Navigation Bar -->
+    <nav align="center">
+        <a href="#home">Home</a> |
+        <a href="#about">About</a> |
+        <a href="#workshops">Workshops</a> |
+        <a href="#schedule">Schedule</a> |
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <hr>
+
+    <!-- Home Section -->
+    <section id="home">
+        <h2 align="center">
+            Welcome to the IT Workshop
+        </h2>
+
+        <p align="center">
+            Explore the world of technology,
+            improve your programming skills,
+            and build your future with us!
+        </p>
+
+        <center>
+            <button onclick="alert('Welcome to IT Workshop!')">
+                Join Now
+            </button>
+        </center>
+    </section>
+
+    <hr>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Our Workshop</h2>
+
+        <p>
+            The IT Workshop is designed for students
+            to learn modern technologies and practical
+            computer skills. It provides knowledge about
+            programming, web development and artificial
+            intelligence.
+        </p>
+    </section>
+
+    <hr>
+
+    <!-- Workshop Section -->
+    <section id="workshops">
+        <h2>Our Workshop Topics</h2>
+
+        <ul>
+            <li>HTML and Web Development</li>
+            <li>Python Programming</li>
+            <li>Artificial Intelligence</li>
+            <li>Machine Learning</li>
+            <li>Cyber Security</li>
+        </ul>
+    </section>
+
+    <hr>
+
+    <!-- Schedule Section -->
+    <section id="schedule">
+        <h2>Workshop Schedule</h2>
+
+        <p>Date: 20 December 2026</p>
+        <p>Time: 10:00 AM - 4:00 PM</p>
+        <p>Venue: College Computer Lab</p>
+    </section>
+
+    <hr>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+
+        <p>Email: itworkshop@gmail.com</p>
+        <p>Phone: 9876543210</p>
+    </section>
+
+    <hr>
+
+    <!-- Footer -->
+    <footer>
+        <p align="center">
+            © 2026 IT Workshop.
+            All Rights Reserved.
+        </p>
+    </footer>
+
+</body>
+</html>
