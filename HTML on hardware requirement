@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hardware Requirements</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: darkblue;
+        }
+
+        h2 {
+            color: #005580;
+        }
+
+        .container {
+            background-color: white;
+            padding: 20px;
+            margin: 20px auto;
+            width: 80%;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+
+        ul {
+            line-height: 2;
+            font-size: 18px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>IT WORKSHOP WEBSITE</h1>
+
+    <div class="container">
+        <h2>Hardware Requirements</h2>
+
+        <p>
+            Hardware requirements are the physical devices
+            needed to develop and use an IT Workshop Website.
+        </p>
+
+        <ul>
+            <li>Computer or Laptop</li>
+            <li>Processor (Intel i3 or above)</li>
+            <li>Minimum 4 GB RAM</li>
+            <li>Hard Disk or SSD (256 GB)</li>
+            <li>Keyboard</li>
+            <li>Mouse</li>
+            <li>Monitor</li>
+            <li>Internet Connection</li>
+            <li>Printer (Optional)</li>
+        </ul>
+    </div>
+
+</body>
+</html>
